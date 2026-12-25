@@ -1,0 +1,28 @@
+{
+  "name": "project_camp",
+  "version": "1.0.0",
+  "description": "a project management application ",
+  "keywords": [
+    "backend",
+    "API",
+    "creation"
+  ],
+  "homepage": "https://github.com/Soham-Ghorpade/Project-Camp#readme",
+  "bugs": {
+    "url": "https://github.com/Soham-Ghorpade/Project-Camp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Soham-Ghorpade/Project-Camp.git"
+  },
+  "license": "ISC",
+  "author": "soham ghorpade",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "prettier": "3.10.3"
+  }
+}
