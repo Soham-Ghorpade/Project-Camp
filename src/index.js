@@ -1,5 +1,6 @@
 import dotenv from "dotenv";
 import app from './app.js';
+import connectDB from './db/index.js';
 
 dotenv.config({
     path: "./.env",
@@ -7,16 +8,12 @@ dotenv.config({
 
 const PORT = process.env.PORT || 8000;
 
-app.get("/", (req,res)=>{
-    res.json({
-        message: "Hello World"
-    })
-})
 
-app.listen(PORT, ()=>{
-    console.log('Server is up and running on port: ', PORT);
-})
+connectDB().then(() => {
+    app.listen(PORT, () => {
+        console.log('Server is up and running on port: ', PORT);
+    });
+}).catch((error) => {
+    console.error("❌ Failed to connect to MongoDB:", error);
+});
 
-
-
-console.log("hello world");
